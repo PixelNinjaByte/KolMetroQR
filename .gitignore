@@ -1,5 +1,6 @@
 out/
 *.apk
+!releases/KolMetroQR-v1.0.apk
 *.jks
 *.keystore
 password.txt

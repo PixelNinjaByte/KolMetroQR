@@ -17,6 +17,10 @@
 
 ---
 
+## Download
+
+Get the [KolMetro QR v1.0 APK](releases/KolMetroQR-v1.0.apk) and read the [v1.0 release notes](releases/v1.0.md).
+
 ## Why KolMetro QR?
 
 KolMetro QR removes the extra searching by opening the Kolkata Metro QR ticketing page for a selected source station. It also keeps recent stations close at hand and includes a few practical tools for using the page comfortably.
