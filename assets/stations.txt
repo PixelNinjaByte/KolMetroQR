@@ -1,0 +1,39 @@
+Baranagar|baranagar
+Belgachia|belgachia
+Bengal Chemical|bengal chemical
+Central|central
+Central Park|central park
+Chandni Chowk|chandni chowk
+City Centre|city centre
+Dakshineswar|dakshineswar
+Dumdum|dumdum
+Dumdum Cantonment|dumdum cantonment
+Esplanade|esplanade
+Girish Park|girish park
+Gitanjali|gitanjali
+Howrah|howrah metro
+Howrah Maidan Metro|howrah maidan metro
+Jai Hind Bimanbandar|jai hind bimanbandar
+Jatin Das Park|jatin das park
+Jessore Road|jessore road
+Kalighat|kalighat
+Karunamayee|karunamayee
+Kavi Nazrul|kavi nazrul
+Mahakaran|mahakaran
+Mahanayak Uttam Kumar|mahanayak uttam kumar
+Mahatma Gandhi Road|mahatma gandhi road
+Maidan|maidan
+Masterda Surya Sen|masterda surya sen
+Netaji|netaji
+Netaji Bhavan|netaji bhavan
+Noapara|noapara
+Park Street|park street
+Phoolbagan|phoolbagan
+Rabindra Sadan|rabindra sadan
+Rabindra Sarobar|rabindra sarobar
+Sahid Khudiram|sahid khudiram
+Salt Lake Sector V|salt lake sector v
+Salt Lake Stadium|salt lake stadium
+Sealdah|sealdah
+Shobhabazar|shobhabazar
+Shyambazar|shyambazar
